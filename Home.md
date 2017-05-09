@@ -4,4 +4,4 @@ Currently the purpose of this repository is a placeholder for the Wiki articles 
 
 The hopes of the project are a completely testable, reactive MVVM set of classes that includes bindable table views for use with Xamarin Forms.
 
-The Xamarin Forms project can be found 
+The Xamarin Forms project can be found [here](https://github.com/redbridge-uk/xamarin.forms/wiki)
